@@ -1,0 +1,1 @@
+Reads threshold settings from a TOML config, ranks pytest case durations from slowest to fastest, and outputs key=value pairs. Accepts -n to preview without saving.
